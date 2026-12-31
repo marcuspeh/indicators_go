@@ -12,7 +12,7 @@ A lightweight, streaming-friendly Go library of technical analysis indicators fo
 ## Installation
 
 ```bash
-go get github.com/marcuspeh/indicators-go
+go get github.com/marcuspeh/indicators_go
 ```
 
 Requires Go 1.23.2 or later.
@@ -25,7 +25,7 @@ package main
 import (
     "fmt"
     "time"
-    "github.com/marcuspeh/indicators-go"
+    "github.com/marcuspeh/indicators_go"
 )
 
 func main() {
